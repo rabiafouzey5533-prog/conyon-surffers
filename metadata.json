@@ -1,0 +1,6 @@
+{
+  "name": "Canyon Surfers",
+  "description": "A Subway Surfers-style 3D off-road endless runner with 4x4 trucks, dirt bikes, dune buggies, and an integrated YouTube Shorts player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
